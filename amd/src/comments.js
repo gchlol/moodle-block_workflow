@@ -125,7 +125,8 @@ class Comment {
             this.modal.getRoot()[0].querySelector('.modal-dialog').style.cssText = 'width: fit-content; max-width: 1280px;';
             this.modal.getRoot()[0].querySelector('.modal-dialog').style.width = 'fit-content';
             this.modal.show();
-            body.querySelector(`.${this.CSS.PANEL} .col-md-3`).classList.add('hidden', 'd-none');
+            // GCHLOL NL: Disable JS incompatible with RemUI. Also non-functional on Boost due to CSS priorities of d-flex overriding these classes.
+            // body.querySelector(`.${this.CSS.PANEL} .col-md-3`).classList.add('hidden', 'd-none');
             const submitButton = body.querySelector(`button[name="${this.CSS.SUBMIT}"]`);
             // Change position of the button.
             submitButton.classList.add('ml-auto', 'mr-0');
